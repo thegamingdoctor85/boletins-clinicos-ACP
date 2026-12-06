@@ -12,3 +12,8 @@ Site público do Departamento Médico do Atlético Clube de Portugal. Apresenta 
 O site é estático. O `netlify.toml` indica a raiz do repositório como pasta de publicação e o site não precisa de um comando de compilação. Para pré-visualizar no computador, abrir `index.html` no navegador.
 
 Fotografia do Estádio da Tapadinha por [Hmf Costa](https://commons.wikimedia.org/wiki/File:Estadio-da-tapadinha_001.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Enquadramento adaptado no site.
+
+
+## Boletins de jogo
+
+Publicar o **Boletim de Aptidão Pré Match** na secção Boletins a partir da avaliação do fisioterapeuta anterior à divulgação da convocatória. Associar a edição ao jogo e conservar a data da avaliação e a autoria indicadas no documento. Cruzar a aptidão registada com a lista de convocados. Quando chegar o boletim pós-jogo, arquivá-lo como uma edição própria do mesmo jogo. Preservar cada edição, incluindo quando coincidem na data. Fazer o commit da página e do ficheiro de cada edição em `main` e confirmar a publicação no Netlify, como para os boletins clínicos.
