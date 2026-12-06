@@ -96,10 +96,12 @@ function renderFixture(fixture) {
   info.append(
     element("p", [fixture.competicao, fixture.jornada === "-" ? "" : fixture.jornada.replace(/^(\d+) Eliminatória$/, "$1.ª eliminatória"), fixture.concentracao ? "Concentração às " + fixture.concentracao : "Concentração não indicada no PDF"].filter(Boolean).join(" · ")),
   );
-  const actions = element("div", null, "actions");
-  actions.append(action("Descarregar PDF original", fixture.pdf));
-  actions.firstChild.download = "";
-  info.append(actions);
+  if (fixture.pdf) {
+    const actions = element("div", null, "actions");
+    actions.append(action("Descarregar PDF original", fixture.pdf));
+    actions.firstChild.download = "";
+    info.append(actions);
+  }
   const groups = element("div", null, "squad-groups");
   for (const [position, label] of Object.entries(positionLabels)) {
     const squad = fixture.jogadores.filter(id => records.plantel[id].posicao === position);
@@ -135,7 +137,7 @@ function renderFixture(fixture) {
 function showFixture() {
   const [route, fixture] = location.hash.slice(1).split("/");
   if (route !== "convocatorias") return;
-  renderFixture(orderedFixtures.find(item => item.id === fixture) ?? orderedFixtures[1] ?? orderedFixtures[0]);
+  renderFixture(orderedFixtures.find(item => item.id === fixture) ?? orderedFixtures.find(item => !item.pendente) ?? orderedFixtures[0]);
 }
 window.addEventListener("hashchange", showFixture);
 showFixture();
