@@ -33,7 +33,7 @@ function route(first = false) {
       else tab.removeAttribute("aria-current");
     }
   }
-  const anchor = (route === "boletim" || route === "arquivo") && document.getElementById(route);
+  const anchor = (route === "boletim" || route === "arquivo" || route === "aptidao-pre-match-2026-12-06") && document.getElementById(route);
   if (anchor) anchor.scrollIntoView();
   else if (!first && view !== currentView) {
     window.scrollTo(0, 0);
