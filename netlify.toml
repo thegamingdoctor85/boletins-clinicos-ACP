@@ -1,2 +1,12 @@
 [build]
   publish = "."
+
+[[redirects]]
+  from = "/boletins/BC_2026-12-10_Boletim_Clinico_ACP.pdf"
+  to = "/boletins/BC_2026-12-09_Boletim_Clinico_ACP.pdf"
+  status = 302
+
+[[redirects]]
+  from = "/boletins/BC_2026-12-10_Boletim_Clinico_ACP_WhatsApp.jpg"
+  to = "/boletins/BC_2026-12-09_Boletim_Clinico_ACP_WhatsApp.jpg"
+  status = 302
