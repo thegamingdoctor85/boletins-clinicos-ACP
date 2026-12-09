@@ -3385,6 +3385,203 @@ window.acpPlans = {
         }
       },
       "nota": null
+    },
+    {
+      "id": "mc-23",
+      "numero": 23,
+      "inicio": "2026-12-07",
+      "fim": "2026-12-13",
+      "fonte": "guias/microciclo-23.pdf",
+      "dias": {
+        "2026-12-07": [
+          {
+            "hora": "09h30",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "09h40",
+            "atividade": "Pesagens · Pregas dos grupos 2 e 3"
+          },
+          {
+            "hora": "09h40–11h00",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h45–10h30",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "10h30–11h00",
+            "atividade": "Ginásio"
+          },
+          {
+            "hora": "11h00",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "11h15",
+            "atividade": "Treino · Tapadinha, sintético"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-08": [
+          {
+            "hora": "Todo o dia",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-09": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h10",
+            "atividade": "Pesagens · Pregas do grupo 1"
+          },
+          {
+            "hora": "08h15–09h05",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h05–09h30",
+            "atividade": "Ginásio"
+          },
+          {
+            "hora": "09h35",
+            "atividade": "Autocarro"
+          },
+          {
+            "hora": "10h00",
+            "atividade": "Treino · Alfeite"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-10": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h15–09h05",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h05–09h40",
+            "atividade": "Ginásio"
+          },
+          {
+            "hora": "09h40",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "10h15",
+            "atividade": "Treino · Tapadinha"
+          },
+          {
+            "hora": "Após o treino",
+            "atividade": "Banhos de gelo"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-11": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h10",
+            "atividade": "Pesagens · Bioimpedância"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h15",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h10–09h30",
+            "atividade": "Pré-ativação"
+          },
+          {
+            "hora": "09h30",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "09h45",
+            "atividade": "Autocarro"
+          },
+          {
+            "hora": "10h15",
+            "atividade": "Treino · Alfeite"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-12": [
+          {
+            "hora": "A definir",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "15h00",
+            "atividade": "Atlético CP · SC Covilhã"
+          }
+        ],
+        "2026-12-13": [
+          {
+            "hora": "Todo o dia",
+            "atividade": "Folga"
+          }
+        ]
+      },
+      "jogos": {
+        "2026-12-12": {
+          "titulo": "Atlético CP · SC Covilhã",
+          "tipo": "Jogo",
+          "hora": "15h00",
+          "competicao": "Liga 3",
+          "jornada": "JORNADA 12"
+        }
+      },
+      "nota": null
     }
   ],
   "mesociclos": [
@@ -4210,6 +4407,10 @@ window.acpPlans = {
     }
   ],
   "documentos": [
+    {
+      "nome": "Microciclo 23.pdf",
+      "pdf": "guias/microciclo-23.pdf"
+    },
     {
       "nome": "Microciclo 22.pdf",
       "pdf": "guias/microciclo-22.pdf"

@@ -22,10 +22,17 @@
     const n = distance(day, game);
     return n === 0 ? "MD" : n < 0 ? "MD−" + (-n) : "MD+" + n;
   };
-  const reports = new Map(
-    Array.from(document.querySelectorAll("#arquivo-lista li a")).map(a => [a.querySelector("time").dateTime, a.href])
-  );
-  reports.set(records.boletim.data, "#boletim");
+  const reports = new Map();
+  for (const link of document.querySelectorAll("#arquivo-lista li a")) {
+    const date = link.querySelector("time").dateTime;
+    const entries = reports.get(date) ?? [];
+    entries.push({href: link.href, label: link.querySelector("strong").textContent});
+    reports.set(date, entries);
+  }
+  function reportLinks(date) {
+    const entries = reports.get(date) ?? [];
+    return entries.map(entry => asLink(entries.length > 1 ? entry.label : "Ver boletim de " + shortDate(date), entry.href, "action"));
+  }
   const callups = new Map(records.convocatorias.map(g => [g.data, g]));
   const monthly = new Map(sources.mesociclos.map(m => [m.id, m]));
   const reference = {id: "mafra-dezembro", data: match.date, titulo: match.label, hora: match.time, local: match.venue};
@@ -43,7 +50,7 @@
     book.push({id: date, start, end, days: span(start, end), games: [{...g,tipo:"Jogo"}]});
   }
   book.sort((a,b) => b.start.localeCompare(a.start));
-  const defaultCycle = book.find(c => c.days.includes(reference.data)) ?? book[0];
+  const defaultCycle = book.find(c => c.days.includes(records.boletim.data)) ?? book[0];
   const dayOf = new Map();
   for (const c of [...book].reverse()) for (const d of c.days) dayOf.set(d, c);
   const monthSources = day => {
@@ -212,7 +219,7 @@
       actions.append(asLink("Ver convocatória", "#convocatorias/" + c.id, "action"));
     }
     if (guide) actions.append(asLink("Abrir PDF · MC " + guide.numero, guide.fonte, "action"));
-    if (reports.has(day)) actions.append(asLink("Ver boletim de " + shortDate(day), reports.get(day), "action"));
+    actions.append(...reportLinks(day));
     if (actions.children.length) daily.append(actions);
     const context = contextBlock(day,cycle);
     if (context) daily.append(context);
@@ -326,7 +333,7 @@
       const actions = element("div", null, "actions plan-actions");
       if (c) actions.append(asLink(hasPlan(c,picked) ? "Abrir agenda do dia" : "Abrir dia no microciclo", microHref(picked,c), "action"));
       if (callups.has(picked)) actions.append(asLink("Abrir convocatória", "#convocatorias/" + callups.get(picked).id, "action"));
-      if (reports.has(picked)) actions.append(asLink("Ver boletim de " + shortDate(picked), reports.get(picked), "action"));
+      actions.append(...reportLinks(picked));
       if (actions.children.length) panel.append(actions);
       body.append(panel);
     }
