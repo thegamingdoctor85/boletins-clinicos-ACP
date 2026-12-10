@@ -1,0 +1,34 @@
+.match-report { min-width: 0; }
+.match-brand { display: flex; align-items: center; gap: .75rem; padding: 1rem 1rem 0; color: var(--navy); }
+.match-metrics .metric { --stamp: var(--blue); }
+.match-metrics .match-apto, .match-table .match-apto { --stamp: #006a42; color: #006a42; }
+.match-metrics .match-condicionado, .match-table .match-condicionado { --stamp: #9c4a00; color: #9c4a00; }
+.match-metrics .match-inapto, .match-table .match-inapto { --stamp: #bc1930; color: #bc1930; }
+.match-table-wrap { max-width: 100%; overflow-x: auto; }
+.match-table { border-collapse: collapse; width: 100%; font-size: .88rem; text-align: left; }
+.match-table th, .match-table td { padding: .45rem .55rem; border-bottom: 1px solid var(--line); }
+.match-table thead { background: var(--blue); color: white; }
+.match-table tbody tr:nth-child(even) { background: #f3f6fa; }
+.match-table tbody td:nth-child(2) { font-weight: 700; }
+.match-player { display: flex; align-items: center; gap: .35rem; min-width: 9.5rem; }
+.match-player img { object-fit: contain; }
+.match-player small { color: var(--blue); }
+@media (max-width: 700px) { .match-table { min-width: 590px; } }
+@media print {
+  body.print-match { background: white; color: black; }
+  body.print-match > :not(main), body.print-match main > :not(#vista-boletins),
+  body.print-match #vista-boletins > :not(.layout), body.print-match .layout > aside,
+  body.print-match .layout > .side > :not(.print-selected), body.print-match .print-selected .actions { display: none !important; }
+  body.print-match main, body.print-match .layout, body.print-match .layout > .side { display: block; width: 100%; margin: 0; padding: 0; }
+  body.print-match .print-selected { border: 0; box-shadow: none; overflow: visible; }
+  body.print-match .match-table-wrap { overflow: visible; }
+  body.print-match .match-table { min-width: 0; font-size: 8pt; line-height: 1.15; }
+  body.print-match .match-table th, body.print-match .match-table td { padding: 1mm 2mm; }
+  body.print-match .match-table thead { display: table-header-group; }
+  body.print-match tr { break-inside: avoid; }
+  body.print-match .match-table img { width: 4mm; height: 4mm; }
+  body.print-match .match-metrics { display: flex; gap: 5mm; padding: 2mm 0; }
+  body.print-match .match-metrics .metric { padding: 1mm 2mm; min-height: 0; }
+  body.print-match .match-brand { padding: 1mm 0; }
+  body.print-match .match-report { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
