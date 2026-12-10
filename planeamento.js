@@ -218,7 +218,11 @@
       daily.append(element("h4", "Plano do dia · Convocatória"), timeline(events));
       actions.append(asLink("Ver convocatória", "#convocatorias/" + c.id, "action"));
     }
-    if (guide) actions.append(asLink("Abrir PDF · MC " + guide.numero, guide.fonte, "action"));
+    if (guide) {
+      const download = asLink("Descarregar PDF", guide.fonte, "action");
+      download.download = "";
+      actions.append(asLink("Abrir PDF · MC " + guide.numero, guide.fonte, "action"), download);
+    }
     actions.append(...reportLinks(day));
     if (actions.children.length) daily.append(actions);
     const context = contextBlock(day,cycle);
