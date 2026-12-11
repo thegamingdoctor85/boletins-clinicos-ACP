@@ -98,8 +98,9 @@ function renderFixture(fixture) {
   );
   if (fixture.pdf) {
     const actions = element("div", null, "actions");
-    actions.append(action("Descarregar PDF original", fixture.pdf));
-    actions.firstChild.download = "";
+    const download = action("Descarregar PDF", fixture.pdf);
+    download.download = "";
+    actions.append(action("Abrir PDF", fixture.pdf), download);
     info.append(actions);
   }
   const groups = element("div", null, "squad-groups");

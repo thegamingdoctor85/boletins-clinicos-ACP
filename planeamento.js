@@ -240,7 +240,7 @@
   function documents() {
     const details = element("details",null,"plan-documents");
     const n = sources.documentos.filter(d => !d.duplicado).length;
-    details.append(element("summary", "Documentos de planeamento · " + n + " originais"));
+    details.append(element("summary", "Documentos de planeamento · " + n));
     const list = element("ul", null, "plan-doc-list");
     for (const doc of sources.documentos.filter(d => !d.duplicado)) {
       const li = element("li");

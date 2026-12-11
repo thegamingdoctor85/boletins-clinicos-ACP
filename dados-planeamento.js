@@ -4407,6 +4407,7 @@ window.acpPlans = {
     }
   ],
   "documentos": [
+    {"nome": "Convocatória · Atlético CP – SC Covilhã · 12/12/2026", "pdf": "convocatorias/covilha-dezembro.pdf"},
     {
       "nome": "Microciclo 23.pdf",
       "pdf": "guias/microciclo-23.pdf"
