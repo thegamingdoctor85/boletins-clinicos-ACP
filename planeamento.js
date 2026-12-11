@@ -31,7 +31,7 @@
   }
   function reportLinks(date) {
     const entries = reports.get(date) ?? [];
-    return entries.map(entry => asLink(entries.length > 1 ? entry.label : "Ver boletim de " + shortDate(date), entry.href, "action"));
+    return entries.map(entry => asLink(entries.length > 1 || entry.href.includes("#aptidao-") ? entry.label : "Ver boletim de " + shortDate(date), entry.href, "action"));
   }
   const callups = new Map(records.convocatorias.map(g => [g.data, g]));
   const monthly = new Map(sources.mesociclos.map(m => [m.id, m]));

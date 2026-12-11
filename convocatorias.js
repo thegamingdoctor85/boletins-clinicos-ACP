@@ -103,6 +103,8 @@ function renderFixture(fixture) {
     actions.append(action("Abrir PDF", fixture.pdf), download);
     info.append(actions);
   }
+  const preMatch = document.getElementById("aptidao-pre-match-" + fixture.data);
+  if (preMatch) info.append(action("Ver relatório pré-jogo", "#" + preMatch.id));
   const groups = element("div", null, "squad-groups");
   for (const [position, label] of Object.entries(positionLabels)) {
     const squad = fixture.jogadores.filter(id => records.plantel[id].posicao === position);
