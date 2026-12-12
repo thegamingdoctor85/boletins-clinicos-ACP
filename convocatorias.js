@@ -105,6 +105,8 @@ function renderFixture(fixture) {
   }
   const preMatch = document.getElementById("aptidao-pre-match-" + fixture.data);
   if (preMatch) info.append(action("Ver relatório pré-jogo", "#" + preMatch.id));
+  const postMatch = document.getElementById("aptidao-pos-match-" + fixture.data);
+  if (postMatch) info.append(action("Ver relatório pós-jogo", "#" + postMatch.id));
   const groups = element("div", null, "squad-groups");
   for (const [position, label] of Object.entries(positionLabels)) {
     const squad = fixture.jogadores.filter(id => records.plantel[id].posicao === position);
