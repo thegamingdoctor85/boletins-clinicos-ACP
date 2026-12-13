@@ -3582,6 +3582,214 @@ window.acpPlans = {
         }
       },
       "nota": null
+    },
+    {
+      "id": "mc-24",
+      "numero": 24,
+      "inicio": "2026-12-14",
+      "fim": "2026-12-20",
+      "fonte": "guias/microciclo-24.pdf",
+      "dias": {
+        "2026-12-14": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h10",
+            "atividade": "Pesagens · Pregas dos grupos 2 e 3"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h15",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h05–09h40",
+            "atividade": "Ginásio"
+          },
+          {
+            "hora": "09h40",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "10h15",
+            "atividade": "Treino · Tapadinha"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-15": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h15–09h05",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h10–09h30",
+            "atividade": "Pré-ativação"
+          },
+          {
+            "hora": "09h30",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "09h45",
+            "atividade": "Autocarro"
+          },
+          {
+            "hora": "10h15",
+            "atividade": "Treino · Alfeite"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-16": [
+          {
+            "hora": "A definir",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "20h45",
+            "atividade": "Sporting CP · Atlético CP"
+          }
+        ],
+        "2026-12-17": [
+          {
+            "hora": "A definir",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "A definir",
+            "atividade": "Treino"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-18": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h15",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h05–09h40",
+            "atividade": "Ginásio"
+          },
+          {
+            "hora": "09h40",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "10h15",
+            "atividade": "Treino · Tapadinha"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-19": [
+          {
+            "hora": "08h30",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h35",
+            "atividade": "Pesagens · Bioimpedância"
+          },
+          {
+            "hora": "08h40–09h45",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "08h45–09h30",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "09h40–10h00",
+            "atividade": "Pré-ativação"
+          },
+          {
+            "hora": "10h10",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "10h30",
+            "atividade": "Treino · Tapadinha"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "14h00",
+            "atividade": "Autocarro"
+          }
+        ],
+        "2026-12-20": [
+          {
+            "hora": "A definir",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "15h00",
+            "atividade": "UD Oliveirense · Atlético CP"
+          }
+        ]
+      },
+      "jogos": {
+        "2026-12-16": {
+          "titulo": "Sporting CP · Atlético CP",
+          "tipo": "Jogo",
+          "hora": "20h45",
+          "competicao": "Taça de Portugal",
+          "jornada": "5.ª eliminatória"
+        },
+        "2026-12-20": {
+          "titulo": "UD Oliveirense · Atlético CP",
+          "tipo": "Jogo",
+          "hora": "15h00",
+          "competicao": "Liga 3",
+          "jornada": "JORNADA 13"
+        }
+      },
+      "nota": null
     }
   ],
   "mesociclos": [
@@ -4407,6 +4615,7 @@ window.acpPlans = {
     }
   ],
   "documentos": [
+    {"nome":"Microciclo 24.pdf","pdf":"guias/microciclo-24.pdf"},
     {"nome": "Convocatória · Atlético CP – SC Covilhã · 12/12/2026", "pdf": "convocatorias/covilha-dezembro.pdf"},
     {
       "nome": "Microciclo 23.pdf",
