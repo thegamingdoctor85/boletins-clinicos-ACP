@@ -181,5 +181,8 @@ for (const [key, title, color, tint] of [
     wrapper.append(playerCard(row.id, row.nome), description);
     group.append(wrapper);
   }
+  if (key === "extra" && records.boletim.notaGeral) {
+    group.append(element("p", records.boletim.notaGeral, "card-body"));
+  }
   bulletin.append(group);
 }
