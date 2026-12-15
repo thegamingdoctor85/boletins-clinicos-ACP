@@ -4615,6 +4615,7 @@ window.acpPlans = {
     }
   ],
   "documentos": [
+    {"nome":"Convocatória · Sporting CP – Atlético CP · 16/12/2026","pdf":"convocatorias/sporting-taca-dezembro.pdf"},
     {"nome":"Microciclo 24.pdf","pdf":"guias/microciclo-24.pdf"},
     {"nome": "Convocatória · Atlético CP – SC Covilhã · 12/12/2026", "pdf": "convocatorias/covilha-dezembro.pdf"},
     {
