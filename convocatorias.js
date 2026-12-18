@@ -151,13 +151,11 @@ const bulletin = document.querySelector("#boletim-web");
 const totals = element("div", null, "metrics");
 const countLabels = [
   ["sem_restricoes", "Sem restrições", "#007b40"],
-  ["avaliacao_pre_treino", "Avaliação pré-treino", "#006e86"],
   ["condicionados", "Condicionados", "#b45a00"],
   ["fora_do_treino", "Fora do treino", "#ce1324"],
   ["plantel", "Atletas no plantel", "#0047ab"],
 ];
 for (const [key, title, color] of countLabels) {
-  if (records.boletim.contagens[key] == null) continue;
   const metric = element("div", null, "metric");
   metric.style.setProperty("--stamp", color);
   metric.append(element("strong", records.boletim.contagens[key]), element("span", title));
