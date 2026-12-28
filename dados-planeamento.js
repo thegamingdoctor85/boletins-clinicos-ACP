@@ -3790,6 +3790,215 @@ window.acpPlans = {
         }
       },
       "nota": null
+    },
+    {
+      "id": "mc-26",
+      "numero": 26,
+      "inicio": "2026-12-28",
+      "fim": "2027-01-03",
+      "fonte": "guias/microciclo-26.pdf",
+      "dias": {
+        "2026-12-28": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h10",
+            "atividade": "Pesagens · Pregas dos grupos 2 e 3"
+          },
+          {
+            "hora": "08h15–09h05",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h05–09h45",
+            "atividade": "Ginásio"
+          },
+          {
+            "hora": "10h00",
+            "atividade": "Treino · Tapadinha"
+          },
+          {
+            "hora": "12h30–14h00",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-29": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h15–09h05",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h15",
+            "atividade": "Autocarro"
+          },
+          {
+            "hora": "10h00",
+            "atividade": "Treino · Alfeite"
+          },
+          {
+            "hora": "Após o treino",
+            "atividade": "Yoga"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-30": [
+          {
+            "hora": "Dia completo",
+            "atividade": "Folga"
+          }
+        ],
+        "2026-12-31": [
+          {
+            "hora": "08h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "08h10",
+            "atividade": "Pesagens"
+          },
+          {
+            "hora": "08h15–09h05",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "08h15–09h10",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "09h05–09h30",
+            "atividade": "Ginásio"
+          },
+          {
+            "hora": "09h35",
+            "atividade": "Autocarro"
+          },
+          {
+            "hora": "10h00",
+            "atividade": "Treino · Alfeite"
+          },
+          {
+            "hora": "12h00–13h30",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2027-01-01": [
+          {
+            "hora": "14h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "14h15–15h30",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "14h30–15h00",
+            "atividade": "Ginásio"
+          },
+          {
+            "hora": "15h00",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "15h30",
+            "atividade": "Treino · Tapadinha"
+          },
+          {
+            "hora": "Após o treino",
+            "atividade": "Banhos de gelo"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2027-01-02": [
+          {
+            "hora": "09h00",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "09h05",
+            "atividade": "Pesagens · Bioimpedância"
+          },
+          {
+            "hora": "09h15–10h00",
+            "atividade": "Pequeno-almoço"
+          },
+          {
+            "hora": "09h15–10h15",
+            "atividade": "Fisioterapia"
+          },
+          {
+            "hora": "10h15–10h35",
+            "atividade": "Pré-ativação"
+          },
+          {
+            "hora": "10h40",
+            "atividade": "Vídeo"
+          },
+          {
+            "hora": "11h15",
+            "atividade": "Treino · Tapadinha"
+          },
+          {
+            "hora": "12h30–14h00",
+            "atividade": "Almoço"
+          },
+          {
+            "hora": "Tarde",
+            "atividade": "Folga"
+          }
+        ],
+        "2027-01-03": [
+          {
+            "hora": "A definir",
+            "atividade": "Concentração"
+          },
+          {
+            "hora": "14h00",
+            "atividade": "Atlético CP · CF Os Belenenses"
+          }
+        ]
+      },
+      "jogos": {
+        "2027-01-03": {
+          "titulo": "Atlético CP · CF Os Belenenses",
+          "tipo": "Jogo",
+          "hora": "14h00",
+          "competicao": "Liga 3",
+          "jornada": "J14 - LIGA 3"
+        }
+      },
+      "nota": null
     }
   ],
   "mesociclos": [
@@ -4612,12 +4821,240 @@ window.acpPlans = {
           }
         }
       }
+    },
+    {
+      "id": "2027-01",
+      "fonte": "guias/mesociclo-2027-01.pdf",
+      "dias": {
+        "2026-12-28": {
+          "tipo": "Treino",
+          "texto": "Treino · Tapadinha",
+          "jogo": null
+        },
+        "2026-12-29": {
+          "tipo": "Treino",
+          "texto": "Treino · Alfeite",
+          "jogo": null
+        },
+        "2026-12-30": {
+          "tipo": "Folga",
+          "texto": "Folga",
+          "jogo": null
+        },
+        "2026-12-31": {
+          "tipo": "Treino",
+          "texto": "Treino · Alfeite",
+          "jogo": null
+        },
+        "2027-01-01": {
+          "tipo": "Treino",
+          "texto": "Treino · Tapadinha",
+          "jogo": null
+        },
+        "2027-01-02": {
+          "tipo": "Treino",
+          "texto": "Treino · Tapadinha",
+          "jogo": null
+        },
+        "2027-01-03": {
+          "tipo": "Jogo",
+          "texto": "Atlético CP · CF Os Belenenses · 14h00",
+          "jogo": {
+            "titulo": "Atlético CP · CF Os Belenenses",
+            "tipo": "Jogo",
+            "hora": "14h00",
+            "competicao": "Liga 3",
+            "jornada": "J14 - LIGA 3"
+          }
+        },
+        "2027-01-04": {
+          "tipo": "Folga",
+          "texto": "Folga",
+          "jogo": null
+        },
+        "2027-01-05": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-06": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-07": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-08": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-09": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-10": {
+          "tipo": "Jogo",
+          "texto": "Caldas · Atlético CP · 14h00",
+          "jogo": {
+            "titulo": "Caldas · Atlético CP",
+            "tipo": "Jogo",
+            "hora": "14h00",
+            "competicao": "Liga 3",
+            "jornada": "J15 - LIGA 3"
+          }
+        },
+        "2027-01-11": {
+          "tipo": "Folga",
+          "texto": "Folga",
+          "jogo": null
+        },
+        "2027-01-12": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-13": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-14": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-15": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-16": {
+          "tipo": "Jogo",
+          "texto": "Atlético CP · Louletano · 15h00",
+          "jogo": {
+            "titulo": "Atlético CP · Louletano",
+            "tipo": "Jogo",
+            "hora": "15h00",
+            "competicao": "Liga 3",
+            "jornada": "J16 - LIGA 3"
+          }
+        },
+        "2027-01-17": {
+          "tipo": "Folga",
+          "texto": "Folga",
+          "jogo": null
+        },
+        "2027-01-18": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-19": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-20": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-21": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-22": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-23": {
+          "tipo": "Jogo",
+          "texto": "U. Santarém · Atlético CP · 15h00",
+          "jogo": {
+            "titulo": "U. Santarém · Atlético CP",
+            "tipo": "Jogo",
+            "hora": "15h00",
+            "competicao": "Liga 3",
+            "jornada": "J17 - LIGA 3"
+          }
+        },
+        "2027-01-24": {
+          "tipo": "Folga",
+          "texto": "Folga",
+          "jogo": null
+        },
+        "2027-01-25": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-26": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-27": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-28": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-29": {
+          "tipo": "Treino",
+          "texto": "Treino",
+          "jogo": null
+        },
+        "2027-01-30": {
+          "tipo": "Jogo",
+          "texto": "Atlético CP · Vit. Sernache · 15h00",
+          "jogo": {
+            "titulo": "Atlético CP · Vit. Sernache",
+            "tipo": "Jogo",
+            "hora": "15h00",
+            "competicao": "Liga 3",
+            "jornada": "J18 - LIGA 3"
+          }
+        },
+        "2027-01-31": {
+          "tipo": "Folga",
+          "texto": "Folga",
+          "jogo": null
+        }
+      }
     }
   ],
   "documentos": [
-    {"nome":"Convocatória · Sporting CP – Atlético CP · 16/12/2026","pdf":"convocatorias/sporting-taca-dezembro.pdf"},
-    {"nome":"Microciclo 24.pdf","pdf":"guias/microciclo-24.pdf"},
-    {"nome": "Convocatória · Atlético CP – SC Covilhã · 12/12/2026", "pdf": "convocatorias/covilha-dezembro.pdf"},
+    {
+      "nome": "Microciclo 26.pdf",
+      "pdf": "guias/microciclo-26.pdf"
+    },
+    {
+      "nome": "Mesociclo Janeiro.pdf",
+      "pdf": "guias/mesociclo-2027-01.pdf"
+    },
+    {
+      "nome": "Convocatória · Sporting CP – Atlético CP · 16/12/2026",
+      "pdf": "convocatorias/sporting-taca-dezembro.pdf"
+    },
+    {
+      "nome": "Microciclo 24.pdf",
+      "pdf": "guias/microciclo-24.pdf"
+    },
+    {
+      "nome": "Convocatória · Atlético CP – SC Covilhã · 12/12/2026",
+      "pdf": "convocatorias/covilha-dezembro.pdf"
+    },
     {
       "nome": "Microciclo 23.pdf",
       "pdf": "guias/microciclo-23.pdf"
