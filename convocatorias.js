@@ -171,7 +171,9 @@ for (const [key, title, color, tint] of [
   group.style.setProperty("--stamp", color);
   group.style.setProperty("--tint", tint);
   group.append(element("h3", title));
-  for (const row of records.boletim.linhas[key]) {
+  const rows = records.boletim.linhas[key];
+  if (!rows.length) group.append(element("p", "Nada a acrescentar.", "card-body"));
+  for (const row of rows) {
     const wrapper = element("div", null, "clinical-row");
     const description = element("div");
     if (row.diagnostico) description.append(element("p", row.diagnostico, "diagnosis"));
