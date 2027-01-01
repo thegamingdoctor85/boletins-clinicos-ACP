@@ -1,8 +1,10 @@
 # Boletins clínicos ACP
 
-Site público do Departamento Médico do Atlético Clube de Portugal. Apresenta a edição mais recente e o arquivo dos boletins já publicados.
+Site público do DCS (Departamento Clínico e de Saúde) do Atlético Clube de Portugal. Apresenta a edição mais recente e o arquivo dos boletins já publicados.
 
 ## Atualizar a edição
+
+Em cada novo boletim, usar a designação institucional **DCS (Departamento Clínico e de Saúde)** em HTML, no PDF e na imagem para WhatsApp. Aplicar a designação também aos cabeçalhos e rodapés que identificam o departamento.
 
 1. Preparar o JPEG final e confirmar a data e o conteúdo para divulgação.
 2. Gerar a página atualizada com `ferramentas/atualizar_site_acp.py` (Python com Pillow). O programa recebe a pasta atual do site, o JPEG e uma pasta de saída nova.
