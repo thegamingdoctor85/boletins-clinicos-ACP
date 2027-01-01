@@ -161,7 +161,7 @@
       ?? book.find(c => c.id === selected) ?? dayOf.get(selected) ?? defaultCycle;
     const {guide, start, end, days} = cycle;
     const day = days.includes(selected) ? selected : defaultDay(cycle);
-    const focused = microView.contains(document.activeElement) && document.activeElement;
+    const focused = microView.contains(document.activeElement) ? document.activeElement : null;
     const heading = cycle.games.map(g => g.titulo).join(" / ") || "Programação semanal";
     const header = topCard(
       cycleTitle(cycle) + " · " + (guide ? "Plano documentado" : "Vista orientativa"),
